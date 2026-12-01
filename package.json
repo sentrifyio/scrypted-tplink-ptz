@@ -1,0 +1,57 @@
+{
+  "name": "@sentrifyio/scrypted-tplink-ptz",
+  "version": "0.0.1",
+  "description": "TP-Link VIGI PTZ mixin for Scrypted with capability detection, presets, tours, park and calibration",
+  "main": "src/main.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "scrypted-webpack",
+    "prepublishOnly": "npm run tsc && npm test",
+    "scrypted-setup-project": "scrypted-setup-project",
+    "prescrypted-setup-project": "scrypted-package-json",
+    "scrypted-vscode-launch": "scrypted-deploy-debug",
+    "prescrypted-vscode-launch": "scrypted-webpack",
+    "scrypted-deploy-debug": "scrypted-deploy-debug",
+    "scrypted-deploy": "scrypted-deploy",
+    "scrypted-debug": "scrypted-debug",
+    "scrypted-readme": "scrypted-readme",
+    "scrypted-package-json": "scrypted-package-json",
+    "test": "node --test -r ts-node/register test/*.test.ts",
+    "tsc": "tsc --noEmit",
+    "prepack": "NODE_ENV=production scrypted-webpack"
+  },
+  "keywords": [
+    "scrypted",
+    "plugin",
+    "vigi",
+    "tp-link",
+    "camera",
+    "ptz",
+    "pan",
+    "tilt",
+    "preset"
+  ],
+  "scrypted": {
+    "name": "TP-Link PTZ",
+    "type": "DeviceProvider",
+    "interfaces": [
+      "DeviceProvider"
+    ]
+  },
+  "dependencies": {
+    "@scrypted/sdk": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "adm-zip": "^0.6.1",
+    "serialize-javascript": "^7.1.4"
+  },
+  "license": "MIT"
+}

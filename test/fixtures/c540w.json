@@ -1,0 +1,231 @@
+{
+  "capability": {
+    "position_pan_range": [
+      "-1.000000",
+      "1.000000"
+    ],
+    "position_tilt_range": [
+      "-1.000000",
+      "1.000000"
+    ],
+    "beyond_move_range": [
+      "-4.000000",
+      "4.000000"
+    ],
+    "speed_pan_max": "1.000000",
+    "speed_tilt_max": "1.000000",
+    "speed_zoom_max": "1.000000",
+    "home_position_mode": "none",
+    "absolute_move_supported": "1",
+    "relative_move_supported": "1",
+    "continuous_move_supported": "1",
+    "calibrate_supported": "1",
+    "position3D_unsupported": "0",
+    "pan_tilt_rotate_sync_supported": "0",
+    "preset_supported": "1",
+    "preset_number_max": "300",
+    "preset_image_freeze_unsupported": "0",
+    "tour_supported": "1",
+    "tour_number_max": "8",
+    "tour_spots_number_max": "8",
+    "tour_stay_time_range": [
+      60000,
+      3600000
+    ],
+    "tour_recurring_times_range": [
+      1,
+      100
+    ],
+    "tour_recurring_duration_range": [
+      1000,
+      10000
+    ],
+    "quick_tour_unsupported": "0",
+    "eflip_mode": [
+      "off",
+      "on"
+    ],
+    "reverse_mode": [
+      "off",
+      "on",
+      "auto"
+    ],
+    "scan_supported": "0",
+    "scan_support_type_list": [
+      "auto_scan",
+      "frame_scan",
+      "random_scan",
+      "tilt_scan",
+      "panorama_scan"
+    ],
+    "park_supported": "1",
+    "park_time_range": [
+      5,
+      720
+    ],
+    "park_support_mode_list": [
+      "preset",
+      "tour"
+    ],
+    "quick_park_unsupported": "0",
+    "plan_supported": "0",
+    "plan_resume_time_range": [
+      5,
+      720
+    ],
+    "plan_number_of_oneday_max": "10",
+    "plan_support_type_list": [
+      "auto_scan",
+      "frame_scan",
+      "random_scan",
+      "tour",
+      "preset",
+      "pattern",
+      "panorama_scan",
+      "tilt_scan",
+      "reboot",
+      "adjust",
+      "disable"
+    ],
+    "poweroff_save_supported": "1",
+    "poweroff_save_time_range": [
+      30,
+      600
+    ],
+    "pattern_supported": "0",
+    "pattern_number_max": "4",
+    "pattern_spots_number_max": "400",
+    "limit_supported": "0",
+    "manual_control_mode": [
+      "compatible",
+      "pedestrian",
+      "motor_vehicle",
+      "non_motor_vehicle",
+      "self_adaptive"
+    ],
+    "manual_control_level": [
+      "low",
+      "normal",
+      "high"
+    ],
+    "aperture_supported": "0",
+    "focus_supported": "0",
+    "speed_control_support": "1",
+    "high_speed_dome": "0",
+    "event_based_tracking_supported": "0",
+    "auto_tracking_supported": "0",
+    "manual_tracking_supported": "0"
+  },
+  "basic_config": {
+    "speed_pan_default": "1.000000",
+    "speed_tilt_default": "0.890000",
+    "speed_zoom_default": "0.670000",
+    "timeout_default": "180000",
+    "proportional_pan_enabled": "0",
+    "elevation_min": "0",
+    "elevation_max": "90",
+    "reverse_mode": "off",
+    "eflip_mode": "off",
+    "sensor_flip_type": "center"
+  },
+  "park_config": {
+    "enabled": "0",
+    "park_time": "600",
+    "action_id": "1",
+    "action_index": "1",
+    "action_mode": "tour",
+    "type": "id"
+  },
+  "presets": {
+    "id": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "name": [
+      "Alpha%20Point",
+      "Bravo%20Point",
+      "Charlie%20Point",
+      "Delta%20Point",
+      "Echo%20Point"
+    ],
+    "read_only": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "position_pan": [
+      "0.500000",
+      "-0.250000",
+      "0.125000",
+      "-0.750000",
+      "0.875000"
+    ],
+    "position_tilt": [
+      "0.300000",
+      "0.600000",
+      "-0.100000",
+      "0.450000",
+      "-0.400000"
+    ],
+    "position_zoom": []
+  },
+  "tours": {
+    "tour_config": {
+      "recurring_times_default": "10",
+      "recurring_duration_default": "36000",
+      "stay_time_default": "300000"
+    },
+    "tour": [
+      {
+        "tour_1": {
+          "index": "0",
+          "name": "Patrol%201",
+          "status": "idle"
+        }
+      }
+    ]
+  },
+  "status": {
+    "position_pan": "0.250000",
+    "status_pan": "idle",
+    "position_tilt": "0.200000",
+    "status_tilt": "idle"
+  },
+  "device_info": {
+    "basic_info": {
+      "device_type": "SECUR.IPCAM",
+      "device_info": "VIGI%20C540-W%202.0%20IPC",
+      "features": 3,
+      "barcode": "TP0000000000000000000000",
+      "device_model": "VIGI%20C540-W",
+      "sw_version": "2.2.3%20Build%20260624%20Rel.34757n",
+      "device_name": "VIGI%20C540-W%202.0",
+      "hw_version": "2.0",
+      "device_alias": "Test%20Camera",
+      "dev_id": "A1B2C3D4E5F60718293A4B5C6D7E8F9012345678",
+      "hw_id": "A1B2C3D4E5F60718293A4B5C6D7E8F90",
+      "fw_cur_id": "0F1E2D3C4B5A69788796A5B4C3D2E1F0",
+      "oem_id": "FEDCBA9876543210FEDCBA9876543210",
+      "region": "UN",
+      "imei": "",
+      "mac": "02-00-00-00-00-01",
+      "manufacturer_name": "TP-LINK",
+      "passwdType": "md5"
+    }
+  },
+  "c340": {
+    "ptz_error": {
+      "ptz": {},
+      "error_code": -40106
+    },
+    "presets_error": {
+      "preset": {},
+      "error_code": -40106
+    }
+  }
+}
